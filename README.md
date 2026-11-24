@@ -56,6 +56,12 @@ My current AI application engineering focus includes LLM fundamentals, retrieval
 
 ## Featured AI Projects
 
+### [Defender Research](https://defender-research-460004627518.us-west1.run.app/)
+
+Explore radiation-dose models and gene-expression results in the production workspace with an approved Google account. [Project source](https://github.com/mganesh1610/radiation-dose-prediction)
+
+---
+
 ### [Gemma Fine-Tuning on Biospecimen Data](https://github.com/mganesh1610/Gemma-Fine-Tuning-on-Biospecimen-data)
 
 > LLM fine-tuning workflow focused on biospecimen-related data.
