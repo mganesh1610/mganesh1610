@@ -56,9 +56,16 @@ My current AI application engineering focus includes LLM fundamentals, retrieval
 
 ## Featured AI Projects
 
-### [Defender Research](https://defender-research-460004627518.us-west1.run.app/)
+### [DEFENDER · Radiation Dose Prediction ML Platform & Agentic AI Copilot](https://defender.mganesh.site/)
 
-Explore radiation-dose models and gene-expression results in the production workspace with an approved Google account. [Project source](https://github.com/mganesh1610/radiation-dose-prediction)
+> End-to-end radiation biodosimetry ML platform and two-agent Google ADK/A2A research copilot — open live demo with no sign-in.
+
+Curated `30M+` gene-expression measurements across 6 NCBI GEO cohorts (`567` biological profiles) with zero-leakage normalization and held-out evaluation on `GSE90909` (`0.777 Gy` donor-balanced MAE for WB + WBC gradient boosting, `0.795 Gy` prespecified WB boosting vs. `1.160 Gy` pretrained neural). Paired with a two-agent Google ADK + A2A research copilot on Cloud Run, BigQuery, Cloud Storage, and Cloudflare Workers (`524` passing agent tests; `16/16` hosted pilot answers matched sources; research prototype, not clinically validated).
+
+- **Live platform (no login):** [defender.mganesh.site](https://defender.mganesh.site/)
+- **Source code:** [radiation-dose-prediction](https://github.com/mganesh1610/radiation-dose-prediction)
+
+`Python` `PyTorch` `scikit-learn` `Google ADK` `A2A` `Cloud Run` `BigQuery` `Cloudflare Workers` `Three.js`
 
 ---
 
