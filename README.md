@@ -1,167 +1,58 @@
-# Ganesh | AI Engineer / Machine Learning Engineer
+# Ganeshkumar Marimuthu
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=AI+Engineering+%7C+Applied+Machine+Learning+%7C+Data+Systems;RAG+%7C+LangChain+%7C+LangGraph+%7C+MCP+Integrations;LLM+Fine-Tuning+%7C+OCR+%7C+Database+Intelligence;Python+%7C+FastAPI+%7C+Kubernetes+%7C+Kafka+%7C+Neo4j;Building+AI-powered+tools+that+move+from+notebook+to+production)](https://git.io/typing-svg)
+**Data Architecture · Applied AI & ML · Analytics & AdTech Systems**
 
----
+6+ years in digital ad operations and commercial analytics ($7M+ annual ad demand, 8-person team), followed by an M.S. in Data Science, Analytics and Engineering at Arizona State University (4.0 GPA) and production Data Architect work at ASU Biodesign Institute. I build end-to-end data platforms, applied ML/AI applications, and analytics systems.
 
-## About Me
-
-I build AI-powered systems across machine learning, data engineering, document intelligence, and backend automation. My work spans LLM fine-tuning, RAG applications, OCR pipelines, graph analytics, database tooling, and real-time data infrastructure.
-
-I am especially interested in AI Engineer and Machine Learning Engineer roles where models, data pipelines, and production software meet.
-
-My current AI application engineering focus includes LLM fundamentals, retrieval-augmented generation, vector databases, embeddings, LangChain/LangGraph workflows, tool calling, MCP integrations, context management, token optimization, and multi-agent systems.
+**Live Demos:** [ASU Research Discovery Atlas (`asu.mganesh.site`)](https://asu.mganesh.site) · [DEFENDER Biodosimetry Platform (`defender.mganesh.site`)](https://defender.mganesh.site/)  
+**Links:** [Portfolio (`mganesh.site`)](https://mganesh.site) · [LinkedIn](https://www.linkedin.com/in/mganesh1610) · [Email](mailto:gmarimu1@asu.edu)
 
 ---
 
-## Tech Stack
+## Featured Work
 
-**AI / Machine Learning**
+| Project | Summary | Stack |
+| :--- | :--- | :--- |
+| **[ASU Research Discovery Atlas](https://github.com/mganesh1610/asu-research-discovery-atlas)** · [Live](https://asu.mganesh.site) | Public research intelligence and hybrid RAG platform indexing 2,433 scholars, 139K+ papers, and $8.38B in grants (`$0/mo` Azure + GCP stack). | `Next.js` `TypeScript` `PostgreSQL / pgvector` `Azure` `GCP Vertex AI` |
+| **[DEFENDER: Radiation Dose Prediction](https://github.com/mganesh1610/radiation-dose-prediction)** · [Live](https://defender.mganesh.site/) | Donor-aware biodosimetry ML platform over 30M+ NCBI GEO probes with held-out `GSE90909` benchmarks, 3D WebGL PCA explorer, and two-agent Google ADK/A2A copilot. | `Python` `PyTorch` `scikit-learn` `Google ADK` `BigQuery` `Cloud Run` |
+| **[Schema Atlas](https://github.com/mganesh1610/AI_database_Analyzer)** | Local, read-only MariaDB schema intelligence viewer with live profiling, FK inspection, SQL Lab, and optional local Ollama analysis. | `Python` `MariaDB` `SQL` `Ollama` |
+| **[Medelite Facility Assessment](https://github.com/mganesh1610/medelite-facility-assessment)** | Full-stack healthcare benchmarking tool integrating live CMS Provider data with QA checks and automated PDF/DOCX executive report generation. | `Python` `FastAPI` `React` `TypeScript` `SQL` |
+| **[DownloadScroller](https://github.com/mganesh1610/DownloadScroller)** | Native, sandboxed macOS app providing a scrollable Dock-style file fan with Quick Look, live search, drag-and-drop, and zero external dependencies. | `Swift` `SwiftUI` `AppKit` `macOS` |
+| **[Real-Time Graph Streaming Pipeline](https://github.com/mganesh1610/End-to-End-Real-Time-Data-Streaming-Pipeline-with-Kubernetes-Kafka-Neo4j)** | Distributed streaming pipeline ingesting NYC Yellow Taxi trips through Kafka on Kubernetes into Neo4j for real-time graph analytics. | `Python` `Kafka` `Kubernetes` `Docker` `Neo4j` |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**LLM / Application Engineering**
-
-![LLM Fundamentals](https://img.shields.io/badge/LLM-Fundamentals-6E40C9?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-Vector_DBs_%26_Embeddings-0A7EA4?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agent_Workflows-2F855A?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-Function_Interfaces-9A3412?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-Integrations-2563EB?style=for-the-badge)
-![Context Management](https://img.shields.io/badge/Context-Management-7C3AED?style=for-the-badge)
-![Token Optimization](https://img.shields.io/badge/Token-Optimization-B45309?style=for-the-badge)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent-Systems-DC2626?style=for-the-badge)
-
-**Data / Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Power_BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**Backend / Infrastructure**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Also built: **[Badge Access ETL Pipeline](https://github.com/mganesh1610/badge-access-data-engineering)** (PDF-to-MySQL/Power BI governance pipeline across 684K+ access records) · **[Apple Silicon Local LLM Benchmarks](https://github.com/mganesh1610/apple-silicon-mlx-mtp-benchmark)** (controlled M5 Pro 48GB MLX MTP/DFlash2 vs. `llama.cpp` inference benchmarks).
 
 ---
 
-## Featured AI Projects
+## Domain Case Studies (Public Datasets)
 
-### [DEFENDER · Radiation Dose Prediction ML Platform & Agentic AI Copilot](https://defender.mganesh.site/)
+Reproducible reference implementations built on public datasets across four domains:
 
-> End-to-end radiation biodosimetry ML platform and two-agent Google ADK/A2A research copilot — open live demo with no sign-in.
+- **AdTech, Programmatic & Growth Analytics**
+  - [Programmatic DSP Bid Shading & Omnichannel Attribution](https://github.com/mganesh1610/programmatic-dsp-rtb-attribution-engine) — iPinYou auction replay, Hillstrom campaign experiments, stochastic pacing, and dbt/LookML attribution marts (`Python`, `SQL`, `BigQuery`, `dbt`, `LookML`)
+  - [Omnichannel MTA & MMM Governance](https://github.com/mganesh1610/omnichannel-mta-governance-attribution-engine) — Shapley/Markov attribution, campaign taxonomy QA, and holdout-calibrated MMM (`Python`, `SQL`, `GA4`)
+  - [Paid Media Creative Testing & ROAS Engine](https://github.com/mganesh1610/paid-media-creative-testing-roas-engine) — Multivariate creative A/B testing, fatigue curves, and budget reallocation (`Python`, `SQL`, `Excel`, `Power BI`)
 
-Curated `30M+` gene-expression measurements across 6 NCBI GEO cohorts (`567` biological profiles) with zero-leakage normalization and held-out evaluation on `GSE90909` (`0.777 Gy` donor-balanced MAE for WB + WBC gradient boosting, `0.795 Gy` prespecified WB boosting vs. `1.160 Gy` pretrained neural). Paired with a two-agent Google ADK + A2A research copilot on Cloud Run, BigQuery, Cloud Storage, and Cloudflare Workers (`524` passing agent tests; `16/16` hosted pilot answers matched sources; research prototype, not clinically validated).
+- **Applied AI, Agents & MLOps**
+  - [Enterprise Agentic RAG & Canary SLO Engine](https://github.com/mganesh1610/enterprise-agentic-rag-mlops-slo-engine) — LangGraph hybrid RRF RAG, PII redaction, vLLM/KServe GPU routing, and canary rollback gates (`Python`, `LangGraph`, `FastAPI`, `Kubernetes`)
+  - [IoT Edge Telemetry & Vertex MLOps](https://github.com/mganesh1610/iot-edge-telemetry-vertex-mlops) — Edge anomaly detection, INT8 quantization, PSI drift monitoring, and GKE/Vertex pipelines (`Python`, `PyTorch`, `GCP`, `Docker`)
+  - [Document NER & Catalog RAG Quote Agent](https://github.com/mganesh1610/rfq-catalog-rag-quote-agent-engine) — Sequence NER, PostgreSQL `pgvector` + BM25 hybrid retrieval, and async FastAPI/React workflows (`Python`, `PostgreSQL`, `React`, `TypeScript`)
 
-- **Live platform (no login):** [defender.mganesh.site](https://defender.mganesh.site/)
-- **Source code:** [radiation-dose-prediction](https://github.com/mganesh1610/radiation-dose-prediction)
+- **Data Engineering & Lakehouse Platforms**
+  - [Merchant Payment & Revenue Spark Analytics](https://github.com/mganesh1610/merchant-payment-revenue-spark-analytics) — Partitioned PySpark/SQL settlement pipelines, dbt/dlt FinOps, and ledger parity checks (`PySpark`, `Snowflake`, `dbt`, `SQL`)
+  - [Clinical HL7/FHIR Predictive Lakehouse](https://github.com/mganesh1610/clinical-fhir-hl7-predictive-lakehouse) — HL7/FHIR interoperability, HIPAA de-identification, and BigQuery/dbt/LookML models (`Python`, `SQL`, `Databricks`, `dbt`)
+  - [Lakehouse Medallion BI](https://github.com/mganesh1610/lakehouse-medallion-genie-sales-bi) · [Airflow Data Quality Platform](https://github.com/mganesh1610/retail-panel-airflow-ai-quality-platform) — Bronze-Silver-Gold medallion modeling, Unity Catalog checks, and Airflow/Snowflake CI gates (`Databricks`, `Airflow`, `Snowflake`, `SQL`)
 
-`Python` `PyTorch` `scikit-learn` `Google ADK` `A2A` `Cloud Run` `BigQuery` `Cloudflare Workers` `Three.js`
-
----
-
-### [Gemma Fine-Tuning on Biospecimen Data](https://github.com/mganesh1610/Gemma-Fine-Tuning-on-Biospecimen-data)
-
-> LLM fine-tuning workflow focused on biospecimen-related data.
-
-Built as a notebook-based AI experimentation project for adapting Gemma models to specialized biomedical-style data. The project highlights practical LLM training workflow, dataset preparation, and model adaptation.
-
-`Jupyter Notebook` `Gemma` `LLM Fine-Tuning` `Biomedical Data` `HuggingFace`
-
----
-
-### [Schema Atlas / AI Database Analyzer](https://github.com/mganesh1610/AI_database_Analyzer)
-
-> Local, read-only database explorer with optional Ollama-powered analysis.
-
-Schema Atlas helps inspect MariaDB schemas, tables, columns, indexes, DDL, live data slices, column profiles, and read-only SQL. It also includes a local AI analysis tab powered by Ollama for database understanding.
-
-`Python` `MariaDB` `SQL` `Ollama` `Database Intelligence` `Data Profiling`
+- **Data Science, Forecasting & Business Analytics**
+  - [Last-Mile Network Capacity & Quality Analytics](https://github.com/mganesh1610/last-mile-network-capacity-quality-analytics) — Depot demand forecasting, inventory simulation, and dbt claims reconciliation (`Python`, `SQL`, `dbt`, `Tableau`)
+  - [Service Capacity & SLA Analytics](https://github.com/mganesh1610/service-capacity-analytics) — Incident workload forecasting and pricing-contract discrepancy reconciliation (`Python`, `SQL`, `Excel`, `Power BI`)
+  - [Subscriber Churn & Retention Uplift](https://github.com/mganesh1610/telecom-churn-cor-uplift-lookml-analytics) · [DTC Subscriber & Deal Model](https://github.com/mganesh1610/dtc-subscriber-growth-partnership-monetization) — Churn uplift, cohort LTV sensitivity, and driver-based forecasting (`Python`, `SQL`, `BigQuery`, `LookML`, `Excel`)
 
 ---
 
-### [DeepSeek OCR Document Understanding](https://github.com/mganesh1610/ANC-DeepSeek-OCR)
+## Core Stack
 
-> Document image to Markdown workflow using DeepSeek-OCR.
-
-Built a Colab-based document understanding workflow that converts document images into structured Markdown, supports deep parsing for figure-level interpretation, and saves reusable `.md` / `.mmd` outputs.
-
-`Jupyter Notebook` `OCR` `DeepSeek-OCR` `Document AI` `Markdown Extraction`
-
----
-
-### [FloorPlan OCR: Room Labels and SqFt Extraction](https://github.com/mganesh1610/Room-Labels-SqFt-Extraction-GPU-Colab)
-
-> Automated floor plan OCR pipeline for extracting room labels and square footage.
-
-Created a GPU/Colab notebook pipeline that extracts room labels and area values from floor plan images, turning a manual multi-week workflow into a faster audit-ready CSV extraction process.
-
-`Jupyter Notebook` `OCR` `Computer Vision` `Data Extraction` `GPU Colab`
-
----
-
-### [Biodosimetry GEO Metadata Pipeline](https://github.com/mganesh1610/Biodosimetry-GEO-Metadata-Pipeline)
-
-> Research data pipeline for mining NCBI GEO metadata.
-
-Built a Python pipeline to collect and clean GEO metadata for radiation-related human and animal studies, supporting downstream gene-expression prediction research workflows.
-
-`Python` `pandas` `Requests` `BeautifulSoup` `Biomedical Data` `Data Pipeline`
-
----
-
-### [Real-Time Data Streaming with Kubernetes, Kafka, and Neo4j](https://github.com/mganesh1610/End-to-End-Real-Time-Data-Streaming-Pipeline-with-Kubernetes-Kafka-Neo4j)
-
-> Scalable graph analytics pipeline on NYC Yellow Taxi data.
-
-Implemented a distributed data engineering pipeline that streams taxi trip data with Kafka, runs on Kubernetes, and loads graph-ready data into Neo4j for analytics.
-
-`Python` `Kafka` `Kubernetes` `Docker` `Neo4j` `Graph Analytics`
-
----
-
-### [Neo4j Graph Data Science with Docker](https://github.com/mganesh1610/Neo4j-Graph-Data-Science-with-Docker-Implementation-)
-
-> PageRank and BFS graph analytics on NYC Yellow Taxi data.
-
-Deployed Neo4j with the Graph Data Science plugin in Docker and ran graph algorithms such as PageRank and BFS on transportation data.
-
-`Python` `Neo4j` `Graph Data Science` `Docker` `PageRank` `BFS`
-
----
-
-### [Codex Mem](https://github.com/mganesh1610/codex-mem)
-
-> Local-first memory search plugin for Codex sessions.
-
-Built a Python-based local memory system for searching prior Codex sessions, with SQLite indexing, optional Chroma semantic search, transcript snippet recall, markdown exports, and a local dashboard.
-
-`Python` `SQLite` `Chroma` `Semantic Search` `Local-First AI Tools`
-
----
-
-## Applied ML Notebooks
-
-- [Imbalance-Aware Binary Classification](https://github.com/mganesh1610/Imbalance-Aware-Binary-Classification): leakage-free binary classification with nested cross-validation, feature selection, threshold tuning, and Balanced Error Rate.
-- [Singapore Population Ageing Analysis](https://github.com/mganesh1610/End-to-End-Data-Science-Analysis-of-Singapore-Population-Ageing-1957-to-2023-plus-Power-BI-Dashboard): end-to-end data science analysis with dashboarding.
-
----
-
-## GitHub Stats
-
-![Ganesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mganesh1610&theme=tokyonight&hide_border=true&show_icons=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mganesh1610&layout=compact&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=mganesh1610&theme=tokyonight&hide_border=true)
-
----
-
-*Building AI systems that connect models, data, and production software.*
+- **Software & AI:** `Python` · `TypeScript` · `Next.js` · `React` · `FastAPI` · `Swift` · `PyTorch` · `scikit-learn` · `LangGraph` · `Google ADK`
+- **Data & Cloud:** `SQL` · `PostgreSQL (pgvector)` · `MariaDB` · `Snowflake` · `BigQuery` · `Databricks` · `PySpark` · `dbt` · `Airflow` · `Kafka` · `Docker` · `Kubernetes` · `Azure` · `GCP` · `AWS`
+- **Analytics & BI:** `Power BI (DAX)` · `Tableau` · `Looker / LookML` · `Excel` · `A/B Testing` · `Causal & Uplift Modeling` · `Forecasting`
+- **AdTech & Growth:** `Google Ad Manager` · `DV360` · `CM360` · `GA4` · `GTM` · `Programmatic Yield & Pacing` · `MTA / MMM`
