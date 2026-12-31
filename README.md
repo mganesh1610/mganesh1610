@@ -151,7 +151,6 @@ Built a Python-based local memory system for searching prior Codex sessions, wit
 
 ## Applied ML Notebooks
 
-- [Avila Dataset Classification](https://github.com/mganesh1610/Avila-Dataset-Classification): neural-network document classification with cross-validation and interpretable evaluation.
 - [Imbalance-Aware Binary Classification](https://github.com/mganesh1610/Imbalance-Aware-Binary-Classification): leakage-free binary classification with nested cross-validation, feature selection, threshold tuning, and Balanced Error Rate.
 - [Singapore Population Ageing Analysis](https://github.com/mganesh1610/End-to-End-Data-Science-Analysis-of-Singapore-Population-Ageing-1957-to-2023-plus-Power-BI-Dashboard): end-to-end data science analysis with dashboarding.
 
